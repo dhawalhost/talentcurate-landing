@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-text-main antialiased selection:bg-black selection:text-white;
+    background-image: theme('backgroundImage.liquid-gradient');
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .liquid-glass {
+    @apply bg-white/70 border border-black/5 shadow-glass backdrop-blur-2xl;
+    transition: theme('transitionProperty.smooth');
+  }
+
+  .liquid-glass:hover {
+    @apply bg-white border-black/10 shadow-glass-hover;
+  }
+
+  .glass-card {
+    @apply bg-white/70 border border-black/5 shadow-glass rounded-2xl p-6 backdrop-blur-2xl;
+    transition: theme('transitionProperty.smooth');
+  }
+
+  .glass-card:hover {
+    @apply bg-white border-black/10 shadow-glass-hover;
+  }
+
+  .btn-primary {
+    @apply bg-black text-white px-6 py-3 rounded-full font-medium transition-all duration-300 hover:bg-zinc-800 hover:scale-105 active:scale-95 shadow-lg shadow-black/10;
+  }
+
+  .btn-secondary {
+    @apply bg-white/50 text-black px-6 py-3 rounded-full font-medium border border-black/5 backdrop-blur-md transition-all duration-300 hover:bg-white hover:border-black/10 hover:scale-105 active:scale-95;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
