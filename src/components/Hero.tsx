@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Sparkles } from 'lucide-react';
+import workspacePreview from '../assets/workspace-preview.png';
 
 export const Hero: React.FC = () => {
     return (
@@ -59,13 +60,11 @@ export const Hero: React.FC = () => {
                     transition={{ duration: 0.8, delay: 0.4 }}
                     className="relative bg-white rounded-[2rem] border border-black/5 shadow-2xl overflow-hidden aspect-[16/9]"
                 >
-                    {/* Placeholder for dashboard image */}
-                    <div className="absolute inset-0 bg-zinc-50 flex items-center justify-center">
-                        <div className="text-zinc-300 text-lg font-medium flex flex-col items-center gap-4">
-                            <div className="w-12 h-12 rounded-full border-2 border-dashed border-zinc-200" />
-                            Interview Workspace Preview
-                        </div>
-                    </div>
+                    <img
+                        src={workspacePreview}
+                        alt="TalentCurate Interview Workspace"
+                        className="w-full h-full object-cover"
+                    />
                 </motion.div>
             </div>
         </section>
